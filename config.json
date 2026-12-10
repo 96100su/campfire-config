@@ -1,5 +1,6 @@
 {
   "upgrades": {
+    "WOOD": { "tapBonus": 1.2 },
     "STARGAZE": { "baseCost": 225000000 }
   },
   "event": {},
