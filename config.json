@@ -1,5 +1,7 @@
 {
-  "upgrades": {},
+  "upgrades": {
+    "STARGAZE": { "baseCost": 225000000 }
+  },
   "event": {},
   "notice": {}
 }
