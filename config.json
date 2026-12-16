@@ -1,8 +1,22 @@
 {
   "upgrades": {
-    "WOOD": { "tapBonus": 1.2 },
-    "STARGAZE": { "baseCost": 225000000 }
+    "WOOD": {
+      "tapBonus": 1.2
+    },
+    "STARGAZE": {
+      "baseCost": 225000000
+    }
   },
   "event": {},
-  "notice": {}
+  "notice": {},
+  "tuning": {
+    "milestones": [
+      25,
+      50,
+      75,
+      100,
+      150,
+      250
+    ]
+  }
 }
